@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "N+WKFGoPw/E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\MNT USER\\Documents\\ADO.NET Assignment\\MiniOrm.Migrations\\MiniOrm.Migrations.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MNT USER\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\MNT USER\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.0\\microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\MNT USER\\.nuget\\packages\\npgsql\\10.0.3\\npgsql.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
