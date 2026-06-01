@@ -1,4 +1,4 @@
-# MiniOrm — README
+# MiniOrm 
 
 MiniOrm is a tiny ADO.NET-based ORM and migration runner used for demoing database mappings and migrations against Postgres.
 
